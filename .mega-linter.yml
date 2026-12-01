@@ -3,3 +3,6 @@ APPLY_FIXES: all
 DISABLE_ERRORS: true
 SHOW_ELAPSED_TIME: true
 FLAVOR_SUGGESTIONS: false
+# Permit authenticated online workflow audits.
+ACTION_ZIZMOR_UNSECURED_ENV_VARIABLES:
+  - GITHUB_TOKEN
